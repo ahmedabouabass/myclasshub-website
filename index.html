@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Class Hub · مركز الصف</title>
+<meta name="description" content="Your whole school day in one place: timetable, lessons, attendance, hand-ins and feedback, in English and Arabic.">
+<link rel="icon" href="img/logo.svg">
+<style>
+:root{--ind:#4F46E5;--ink:#1E1B4B;--mute:#64748B;--card:#F8FAFC;--line:#E5E7EB;--chip:#EEF2FF;--or:#B5541A;--bg:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:#0E0D1C;--ink:#EEF0FF;--mute:#A5AEC4;--card:#17162B;--line:#2A2945;--chip:#23214A}}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+a{color:var(--ind)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header .wrap{display:flex;align-items:center;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--ink);text-decoration:none}
+.brand img{width:34px;height:34px}.brand b{color:var(--or)}
+.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:12px;padding:11px 20px;font-weight:700;text-decoration:none;font-size:16px;border:2px solid var(--ind);white-space:nowrap}
+.pri{background:var(--ind);color:#fff}.sec{color:var(--ind)}
+header .btn{margin-inline-start:auto;padding:8px 14px;font-size:14px}
+.hero{text-align:center;padding:18px 0 8px}
+h1{font-size:clamp(30px,5vw,48px);line-height:1.08;margin:0;letter-spacing:-.02em}
+h1 span{color:var(--or)}
+.ar{color:var(--or);font-weight:700;font-size:19px;margin:6px 0 20px}
+.video{position:relative;border-radius:22px;overflow:hidden;background:#000;aspect-ratio:16/9;box-shadow:0 26px 60px -24px rgba(30,27,75,.55)}
+.video video{width:100%;height:100%;display:block}
+.ctas{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin:22px 0 6px}
+.mv{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:16px 0 0;color:var(--mute);font-size:15px}
+.mv span{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:7px 14px}
+.mv strong{color:var(--ink)}
+.tabs{display:flex;gap:6px;justify-content:center;flex-wrap:wrap;margin:44px 0 18px}
+.tabs button{font:inherit;font-weight:700;font-size:15px;border:1px solid var(--line);background:var(--bg);color:var(--mute);padding:9px 16px;border-radius:999px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ind);border-color:var(--ind);color:#fff}
+.panel{display:none;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;min-height:250px}
+.panel.on{display:grid;grid-template-columns:1fr 230px;gap:24px;align-items:center}
+@media(max-width:700px){.panel.on{grid-template-columns:1fr}.panel .shot{display:none}}
+.panel h2{margin:0 0 6px;font-size:24px}
+.panel p.lead{margin:0 0 14px;color:var(--mute)}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:10px 18px;margin:0;padding:0;list-style:none}
+@media(max-width:520px){.list{grid-template-columns:1fr}}
+.list li{display:flex;gap:10px;align-items:flex-start;font-size:15px}
+.list li i{font-style:normal;flex:0 0 28px;height:28px;border-radius:9px;background:var(--chip);display:grid;place-items:center;font-size:15px}
+.soon{font-size:11px;font-weight:700;color:var(--or);background:#FDECD9;border-radius:999px;padding:1px 7px;margin-inline-start:4px}
+.shot{border:6px solid #1E1B4B;border-radius:24px;overflow:hidden;background:#fff}
+.shot img{display:block;width:100%;height:330px;object-fit:cover;object-position:top}
+.faq details{border-bottom:1px solid var(--line);padding:10px 0}
+.faq summary{font-weight:700;cursor:pointer}
+.faq details p{margin:6px 0 0;color:var(--mute)}
+footer{margin-top:46px;padding:22px 0 30px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
+footer .wrap{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#"><img src="img/logo.svg" alt="">Class <b>Hub</b></a>
+  <a class="btn pri" href="https://class-hub-teachers.lovable.app">Try Class Hub</a>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <h1>Your whole school day, <span>in one place.</span></h1>
+    <p class="ar">مركز الصف: يومك الدراسي كله في مكان واحد</p>
+    <!-- To swap in the final cut, replace video/class-hub.mp4 and video/poster.jpg -->
+    <div class="video"><video controls playsinline preload="metadata" poster="video/poster.jpg"><source src="video/class-hub.mp4" type="video/mp4">Your browser can't play this video.</video></div>
+    <div class="ctas">
+      <a class="btn pri" href="https://class-hub-teachers.lovable.app">Try Class Hub</a>
+      <a class="btn sec" href="mailto:hello@myclasshub.app">Get in touch</a>
+    </div>
+    <div class="mv">
+      <span><strong>Mission:</strong> everything a teacher needs, in one place</span>
+      <span><strong>Vision:</strong> every student seen, heard and learning on their own</span>
+    </div>
+  </section>
+
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-t="t1">Teachers</button>
+    <button role="tab" aria-selected="false" data-t="t2">Students and families</button>
+    <button role="tab" aria-selected="false" data-t="t3">Wellbeing</button>
+    <button role="tab" aria-selected="false" data-t="t4">IB schools</button>
+    <button role="tab" aria-selected="false" data-t="t6">Privacy and safety</button>
+    <button role="tab" aria-selected="false" data-t="t5">Questions</button>
+  </div>
+
+  <section class="panel on" id="t1" role="tabpanel">
+    <div>
+      <h2>Set up in three steps</h2>
+      <p class="lead">Sign in with Google or Microsoft, add your timetable, connect your lessons folder. Then teach.</p>
+      <ul class="list">
+        <li><i>📅</i>Today’s classes with one Join button</li>
+        <li><i>✅</i>Attendance in a few taps</li>
+        <li><i>🎡</i>Name wheel with no repeats</li>
+        <li><i>💬</i>Comments on each student</li>
+        <li><i>📥</i>Hand-ins with a swipe review</li>
+        <li><i>📹</i>Works beside Meet and Zoom</li>
+      </ul>
+    </div>
+    <div class="shot"><img src="img/teach-screen.jpg" alt="Teach screen"></div>
+  </section>
+
+  <section class="panel" id="t2" role="tabpanel">
+    <div>
+      <h2>Students know where to be</h2>
+      <p class="lead">Their day, their work and their feedback, in one place. Families can follow along.</p>
+      <ul class="list">
+        <li><i>🗓️</i>Every period, with Join</li>
+        <li><i>🙋</i>“I’m here” when they arrive</li>
+        <li><i>📚</i>Materials, books and links</li>
+        <li><i>📤</i>Hand in a photo, file or link</li>
+        <li><i>💬</i>Notes to families from the teacher</li>
+        <li><i>👪</i>A family view <span class="soon">Coming</span></li>
+      </ul>
+    </div>
+    <div class="shot"><img src="img/student-day.jpg" alt="A student's day"></div>
+  </section>
+
+  <section class="panel" id="t3" role="tabpanel">
+    <div>
+      <h2>Calm teachers, confident students</h2>
+      <p class="lead">Good learning needs people who feel looked after.</p>
+      <ul class="list">
+        <li><i>🌿</i>Mindful minute</li>
+        <li><i>🤸</i>Movement break</li>
+        <li><i>💓</i>Class pulse check-ins</li>
+        <li><i>☕</i>Less admin for teachers</li>
+        <li><i>🧭</i>Students plan their own work</li>
+      </ul>
+    </div>
+    <div class="shot"><img src="img/teacher-home.jpg" alt="Teacher home screen"></div>
+  </section>
+
+  <section class="panel" id="t4" role="tabpanel">
+    <div>
+      <h2>Ready for IB schools</h2>
+      <p class="lead">Built by a PYP teacher, with the IB tools in from the start.</p>
+      <ul class="list">
+        <li><i>🚀</i>PYP Exhibition planning</li>
+        <li><i>🛂</i>Learner passports</li>
+        <li><i>🗂️</i>Portfolios <span class="soon">Coming</span></li>
+        <li><i>🎨</i>Your school’s theme <span class="soon">Coming</span></li>
+      </ul>
+    </div>
+    <div class="shot"><img src="img/hand-ins.jpg" alt="Hand-ins screen"></div>
+  </section>
+
+  <section class="panel faq" id="t6" role="tabpanel" style="display:none">
+    <div>
+      <h2>Safe for your class</h2>
+      <p class="lead">Here is what Class Hub keeps, who can see it, and what it never does.</p>
+      <ul class="list">
+        <li><i>🔐</i>Sign in with Google or Microsoft. No new password to make.</li>
+        <li><i>📁</i>Google Drive: only the files and folders you pick. OneDrive: only to list folders so you can choose one.</li>
+        <li><i>👩‍🏫</i>Teachers see only the students in their own classes.</li>
+        <li><i>🎒</i>Students see only their own work, attendance and feedback.</li>
+        <li><i>🔒</i>Handed-in work is stored privately for the student and their teacher.</li>
+        <li><i>🚫</i>Your data is never sold and never used for ads.</li>
+        <li><i>🗑️</i>Delete your account in the app, and its records and files go with it.</li>
+        <li><i>✨</i>AI reads a timetable photo you upload. Family note drafts leave out the student’s name.</li>
+      </ul>
+      <p class="lead" style="margin-top:16px">Class Hub’s hosting and AI providers may process data outside Saudi Arabia. <a href="https://class-hub-teachers.lovable.app/privacy">Read the full privacy policy</a>.</p>
+    </div>
+  </section>
+
+  <section class="panel faq" id="t5" role="tabpanel" style="display:none">
+    <div>
+      <details><summary>Does it work in Arabic?</summary><p>Yes. Every screen works in English and Arabic.</p></details>
+      <details><summary>Which accounts can sign in?</summary><p>Google or Microsoft accounts. Some schools limit outside apps on school accounts.</p></details>
+      <details><summary>Where is student work kept?</summary><p>Privately, for the student and their teacher only. Lessons stay in your own Drive or OneDrive.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <span>Class Hub · مركز الصف · Made by a teacher, for teachers.</span>
+  <span><a href="https://class-hub-teachers.lovable.app/privacy">Privacy</a> · <a href="https://class-hub-teachers.lovable.app/about">About</a> · <a href="mailto:hello@myclasshub.app">hello@myclasshub.app</a></span>
+</div></footer>
+
+<script>
+const tabs=[...document.querySelectorAll('[role=tab]')];
+tabs.forEach(b=>b.addEventListener('click',()=>{
+  tabs.forEach(x=>x.setAttribute('aria-selected',x===b));
+  document.querySelectorAll('[role=tabpanel]').forEach(p=>{const on=p.id===b.dataset.t;p.classList.toggle('on',on);p.style.display=on?(p.classList.contains('faq')?'block':''):'none';});
+}));
+document.querySelectorAll('[role=tabpanel]').forEach(p=>{if(!p.classList.contains('on'))p.style.display='none';});
+</script>
+</body>
+</html>
