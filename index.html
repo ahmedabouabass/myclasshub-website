@@ -49,6 +49,18 @@ h1 span{color:var(--or)}
 .faq details p{margin:6px 0 0;color:var(--mute)}
 footer{margin-top:46px;padding:22px 0 30px;border-top:1px solid var(--line);color:var(--mute);font-size:14px}
 footer .wrap{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
+.tools{margin:56px 0 0}
+.tools h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 4px;text-align:center}
+.tools p.lead{text-align:center;color:var(--mute);margin:0 0 22px}
+.feature{display:grid;grid-template-columns:1.3fr 1fr;gap:22px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:18px;margin:0 0 22px}
+@media(max-width:700px){.feature{grid-template-columns:1fr}}
+.feature img{width:100%;border-radius:14px;display:block}
+.feature h3{font-size:22px;margin:0 0 6px}.feature p{margin:0;color:var(--mute)}
+.tgroup{font-size:19px;margin:30px 0 12px}
+.tgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:16px}
+.tool{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;margin:0}
+.tool img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid var(--line)}
+.tool figcaption{padding:12px 14px 14px}.tool b{display:block;font-size:16px}.tool span{color:var(--mute);font-size:14.5px}
 </style>
 </head>
 <body>
@@ -167,6 +179,16 @@ footer .wrap{display:flex;gap:12px;flex-wrap:wrap;justify-content:space-between}
       <details><summary>Which accounts can sign in?</summary><p>Google or Microsoft accounts. Some schools limit outside apps on school accounts.</p></details>
       <details><summary>Where is student work kept?</summary><p>Privately, for the student and their teacher only. Lessons stay in your own Drive or OneDrive.</p></details>
     </div>
+  </section>
+
+  <section class="tools" id="tools">
+    <h2>Every tool, for teachers and students</h2>
+    <p class="lead">One app for the whole lesson. Names in these pictures are made up.</p>
+    <div class="feature"><img src="img/tools/running-class.jpg" alt="A live lesson in Class Hub with slides, students and hand-ins"><div><h3>Teach the whole lesson from one screen</h3><p>Your slides play inside Class Hub, so you share one tab all period. Students press Turn in, and you see each hand-in arrive and can give feedback straight away.</p></div></div>
+    <h3 class="tgroup">For teachers</h3>
+    <div class="tgrid"><figure class="tool"><img src="img/tools/teacher-today.jpg" alt="Today in Class Hub" loading="lazy"><figcaption><b>Today</b><span>Every class with its time, Online or On campus, and a countdown to the next one.</span></figcaption></figure><figure class="tool"><img src="img/tools/teacher-teach.jpg" alt="Teach screen in Class Hub" loading="lazy"><figcaption><b>Teach screen</b><span>Join, slides, hand-ins and comments for the lesson, in one tab you can share.</span></figcaption></figure><figure class="tool"><img src="img/tools/teacher-wheelspin.jpg" alt="Name wheel in Class Hub" loading="lazy"><figcaption><b>Name wheel</b><span>Pick a student fairly. Nobody comes up twice until everyone has had a turn.</span></figcaption></figure><figure class="tool"><img src="img/tools/teacher-wheel.jpg" alt="One-tap feedback in Class Hub" loading="lazy"><figcaption><b>One-tap feedback</b><span>Answered correctly, superb, good effort or needs help, saved as you teach.</span></figcaption></figure><figure class="tool"><img src="img/tools/teacher-take.jpg" alt="Attendance in Class Hub" loading="lazy"><figcaption><b>Attendance</b><span>Present, late or absent in a few taps.</span></figcaption></figure><figure class="tool"><img src="img/tools/teacher-part.jpg" alt="Participation marks in Class Hub" loading="lazy"><figcaption><b>Participation marks</b><span>Tap who joins in, and get a suggested mark for each unit.</span></figcaption></figure><figure class="tool"><img src="img/tools/teacher-notes.jpg" alt="Student notes in Class Hub" loading="lazy"><figcaption><b>Student notes</b><span>A comment on any student, written, spoken or with a photo.</span></figcaption></figure><figure class="tool"><img src="img/tools/teacher-handin.jpg" alt="Hand-ins in Class Hub" loading="lazy"><figcaption><b>Hand-ins</b><span>See who handed in each task and who still needs to.</span></figcaption></figure><figure class="tool"><img src="img/tools/teacher-pulse.jpg" alt="Class Pulse in Class Hub" loading="lazy"><figcaption><b>Class Pulse</b><span>Attendance, hand-ins and who joined in, safe to show with names hidden.</span></figcaption></figure><figure class="tool"><img src="img/tools/teacher-move.jpg" alt="Movement break in Class Hub" loading="lazy"><figcaption><b>Movement break</b><span>A quick move for the class when energy drops.</span></figcaption></figure><figure class="tool"><img src="img/tools/teacher-calm.jpg" alt="Mindful minute in Class Hub" loading="lazy"><figcaption><b>Mindful minute</b><span>Breathing, senses and a listening bell for a calm start.</span></figcaption></figure><figure class="tool"><img src="img/tools/teacher-votes.jpg" alt="Class votes in Class Hub" loading="lazy"><figcaption><b>Class votes</b><span>Ask a question and let every student vote.</span></figcaption></figure><figure class="tool"><img src="img/tools/teacher-passport.jpg" alt="Learner passports in Class Hub" loading="lazy"><figcaption><b>Learner passports</b><span>One page per student with attendance, work and comments, ready to print.</span></figcaption></figure><figure class="tool"><img src="img/tools/teacher-pypx.jpg" alt="PYP Exhibition in Class Hub" loading="lazy"><figcaption><b>PYP Exhibition</b><span>Groups, mentors and milestones on the way to exhibition day.</span></figcaption></figure></div>
+    <h3 class="tgroup">For students</h3>
+    <div class="tgrid"><figure class="tool"><img src="img/tools/student-home.jpg" alt="My day in Class Hub" loading="lazy"><figcaption><b>My day</b><span>The next lesson, the Join button and a countdown, the moment a student opens it.</span></figcaption></figure><figure class="tool"><img src="img/tools/student-stoday.jpg" alt="Today's lessons in Class Hub" loading="lazy"><figcaption><b>Today's lessons</b><span>What we learn today, the slides and the practice links.</span></figcaption></figure><figure class="tool"><img src="img/tools/student-tt.jpg" alt="Class timetable in Class Hub" loading="lazy"><figcaption><b>Class timetable</b><span>Every subject with its time and Join link.</span></figcaption></figure><figure class="tool"><img src="img/tools/student-stasks.jpg" alt="Tasks to finish in Class Hub" loading="lazy"><figcaption><b>Tasks to finish</b><span>The work to hand in this week, all in one list.</span></figcaption></figure><figure class="tool"><img src="img/tools/student-dreport.jpg" alt="Day report in Class Hub" loading="lazy"><figcaption><b>Day report</b><span>What we learned and who shone today.</span></figcaption></figure></div>
   </section>
 </main>
 
